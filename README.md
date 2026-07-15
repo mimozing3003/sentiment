@@ -640,4 +640,4 @@ Distributed under the MIT License. See [LICENSE](file:///LICENSE) for more infor
 
 ---
 
-<center>Built by Somujit &copy; 2026. All rights reserved.</center>
+<center>Built by Saumojit Roy &copy; 2026. All rights reserved.</center>
